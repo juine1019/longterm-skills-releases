@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "HANDOFF-CLAUDE-CODE-2026-11-29.txt",
+      "sha256": "cae1d5b33f79fa28c020345bde20aefb38ccb4f95a5e70e610c5fb1e56179f8a"
+    },
+    {
+      "path": "HANDOFF-CODEX-2026-11-29.txt",
+      "sha256": "46eebe401e9cb285989591f72faf1849ffa519a02b9711e54bf70c07e03c57f3"
+    },
+    {
+      "path": "MOTHER-PC-UPDATE-ITEMS-2026-11-29.txt",
+      "sha256": "c416a00237ed1c0293ada386913224cb278370ada6692173e1c6bdf84c8d1c7f"
+    },
+    {
+      "path": "skills/kohi-training/SKILL.md",
+      "sha256": "7d7f31a62cc2cacf69aef8f16dc520c923c57b1c46fce067c2e3a38edabfda20"
+    }
+  ]
+}

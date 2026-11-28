@@ -1,0 +1,7 @@
+{
+  "scope": "local reference hashes only; original files excluded",
+  "sources": {
+    ".agents/skills/longterm-auto-login/SKILL.md": "6df805dc325ab4826e180588e099653c1adede869ad57d85abca7560045407e2",
+    ".agents/skills/longterm-session/SKILL.md": "58e34bc96dc1618742c1412c6879803c4ad321776351cba75baf81366625c6ec"
+  }
+}
